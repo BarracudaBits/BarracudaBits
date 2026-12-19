@@ -1,8 +1,10 @@
 ![BarracudaBits — Small tools. Meaningful improvements.](assets/banner.svg)
 
-I build tools for the media library I use every day. When I’m picking a movie to watch again, I want to know **how much I liked it** as well as what everyone else thought.
+I like to start with a task I keep repeating and ask what would make it easier. Sometimes that means automating a few steps. Other times it’s as simple as putting a useful control where I already need it.
 
-## Featured project · [User Rating for Jellyfin](https://github.com/BarracudaBits/jellyfin-plugin-userrating)
+## Projects
+
+### [User Rating for Jellyfin](https://github.com/BarracudaBits/jellyfin-plugin-userrating)
 
 My fork of [crack666’s User Rating](https://github.com/crack666/jellyfin-plugin-userrating) puts your score next to the community rating in Jellyfin Web. I added decimal scores, a compact rating menu, and a way to clear a rating right from the movie page.
 
@@ -14,4 +16,4 @@ My fork of [crack666’s User Rating](https://github.com/crack666/jellyfin-plugi
 
 ![C#, .NET, JavaScript, TypeScript, HTML, CSS and Git](assets/tools.svg)
 
-I use C# and .NET on the server, with JavaScript and CSS for the controls you see in the browser. I’m especially interested in self-hosting, media organization, and the details that make a web interface easier to use.
+I use C# and .NET for server-side work and JavaScript, TypeScript, HTML, and CSS for the web. I’m particularly interested in self-hosting, automation, and interface design.
