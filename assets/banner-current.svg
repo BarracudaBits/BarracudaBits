@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="270" viewBox="0 0 1040 270">
+<title>BarracudaBits — Small tools. Meaningful improvements.</title>
+<defs><clipPath id="frame"><rect width="100%" height="100%" rx="18"/></clipPath>
+<linearGradient id="skin" x1="0" x2=".28" y1="0" y2="1"><stop stop-color="#0485b1"/><stop offset=".58" stop-color="#0ac9c4"/><stop offset="1" stop-color="#7fffe3"/></linearGradient>
+<linearGradient id="water" x1=".05" y1=".9" x2=".95" y2=".1"><stop stop-color="#05142d"/><stop offset=".53" stop-color="#063452"/><stop offset="1" stop-color="#087792"/></linearGradient>
+<linearGradient id="light" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5aeadc" stop-opacity=".24"/><stop offset="1" stop-color="#2abaca" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#frame)"><rect width="100%" height="100%" fill="url(#water)"/>
+<g transform="translate(0 0)">
+<path fill="url(#light)" d="M770 0H879L476 270H221ZM913 0H946L644 270H553ZM984 0H1097L861 270H733Z"/>
+<path fill="#44caf0" opacity=".14" d="M0 238Q228 312 567 118Q401 234 184 270H0ZM835 270Q972 221 1040 114V177Q940 250 835 270"/>
+<g fill="none" stroke="#52d9d4" opacity=".58"><circle cx="950" cy="51" r="7" stroke-width="2"/><circle cx="932" cy="29" r="3"/><circle cx="648" cy="49" r="5"/><circle cx="659" cy="31" r="2"/><circle cx="931" cy="205" r="4"/><circle cx="914" cy="222" r="8" stroke-width="2"/></g>
+</g>
+<g fill="#4dd8e1"><path d="M408 215Q486 209 576 160Q508 205 408 215" opacity=".65"/><path d="M477 233Q534 219 574 191Q545 217 477 233" opacity=".46"/></g>
+<g font-family="Segoe UI,DejaVu Sans,sans-serif"><text x="54" y="129" font-size="61" font-weight="700" letter-spacing="-2.5" fill="#f3fbff">Barracuda<tspan fill="#44e5cd">Bits</tspan></text><text x="57" y="169" font-size="21" fill="#b9dbe9">Small tools. Meaningful improvements.</text></g>
+<g transform="translate(505 24) rotate(-3 275 130) scale(.87)"><g stroke-linecap="round" stroke-linejoin="round">
+<path fill="#0784a5" d="M163 105Q188 77 179 41Q205 46 239 91L282 89Q304 67 310 25Q360 33 379 83Z"/>
+<path fill="#54e9d8" d="M179 41Q205 46 239 91L201 69L185 87Q193 62 179 41M310 25Q360 33 379 83L333 53L298 77Q311 49 310 25"/>
+<path fill="#0c688a" d="M170 160Q164 185 128 206Q191 204 222 174L296 179Q282 212 245 228Q315 222 351 172Z"/>
+<path fill="#32c5cc" d="M128 206Q168 201 201 176L222 174Q191 204 128 206M245 228Q298 213 323 178L351 172Q315 222 245 228"/>
+<path fill="url(#skin)" d="M105 149C76 140 52 96 4 103Q44 121 54 166Q50 207 21 240Q76 221 103 170C226 157 276 243 444 185Q513 161 575 96L534 105L561 74Q467 74 395 64C260 42 160 134 105 149Z"/>
+<path fill="#067699" d="M4 103Q44 121 54 166L105 149C76 140 52 96 4 103M54 166Q50 207 21 240Q67 207 80 170Z"/>
+<path fill="#61f7da" d="M4 103Q43 101 81 137Q34 110 4 103M21 240Q65 217 95 180Q62 228 21 240"/>
+<path fill="#5cf5d6" d="M105 149C185 119 266 42 395 64Q461 74 561 74Q471 82 390 77C259 65 197 141 105 149"/>
+<path fill="#c6f9fa" d="M103 170C196 142 300 188 384 147Q462 112 534 105L575 96Q513 161 444 185C276 243 226 157 103 170Z"/>
+<path fill="#65cde0" d="M103 170C194 138 278 158 353 135Q326 177 375 198C259 210 198 158 103 170"/>
+<path fill="#064866" d="M105 159Q217 120 326 113L298 128Q197 135 105 159"/>
+<path fill="#075574" d="M154 141L137 139L151 134L171 138M184 133L161 128L179 120L202 129M216 126L192 114L213 104L235 123M250 121L229 97L253 89L272 117M288 115L270 84L293 79L308 114M323 111L311 76L333 74L341 97Z"/>
+<path fill="#097594" d="M349 145Q309 207 200 215Q242 197 258 174L226 179Q273 149 349 145"/>
+<path fill="#082c4a" d="M349 145Q313 190 200 215Q250 192 286 166Z"/>
+<path fill="#68f3de" d="M226 179Q273 149 349 145Q296 159 226 179"/>
+<path fill="#0a4966" d="M373 85Q317 131 385 179Q346 132 373 85"/>
+<path fill="#18a0b0" d="M358 89Q321 120 348 156Q335 125 358 89"/>
+<path fill="#07304b" d="M425 146Q429 139 437 139C480 138 524 104 563 85L555 103L575 96Q510 143 448 146L455 153Q440 151 430 142"/>
+<path fill="#08233e" d="M439 142Q500 109 563 85Q526 132 455 144Z"/>
+<path fill="#f3ffff" d="M479 124L495 117L491 131ZM515 108L529 101L522 115ZM533 112L537 103L543 107Z"/>
+<path fill="#84deea" d="M453 157Q502 149 551 119Q505 159 445 167Z"/>
+<path fill="#076783" d="M532 87q-9 -4 -14 3q8 2 14 -3"/>
+<path fill="#6af3da" d="M372 123Q403 158 442 118L431 91L377 96Z"/>
+<ellipse cx="409" cy="104" rx="33" ry="31" fill="#07304b"/>
+<ellipse cx="409" cy="103" rx="29" ry="27" fill="#d6ffff"/>
+<circle cx="417" cy="105" r="22" fill="#0fa7b4"/>
+<circle cx="420" cy="106" r="18" fill="#041a33"/>
+<circle cx="426" cy="98" r="6.8" fill="white"/><circle cx="414" cy="115" r="3" fill="#94f9fa"/>
+<path fill="#053554" d="M371 91Q387 50 438 79Q418 77 400 74Q385 73 371 91"/>
+<path fill="#9effee" d="M371 80Q391 45 434 70Q397 53 371 80"/>
+</g></g></g></svg>
