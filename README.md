@@ -1,4 +1,4 @@
-![BarracudaBits — Small tools. Meaningful improvements.](assets/banner.svg?theme=marine)
+![BarracudaBits — Small tools. Meaningful improvements.](https://raw.githubusercontent.com/BarracudaBits/BarracudaBits/065aff9668e78aab4f81f11655838b29d554512b/assets/banner.svg)
 
 I build tools for the places I already spend time, from my media library to the Windows desktop. Most start with a small task I want to make easier.
 
