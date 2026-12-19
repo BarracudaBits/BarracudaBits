@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="244" viewBox="0 0 1040 244">
+<title>BarracudaBits — Small tools. Meaningful improvements.</title>
+<defs>
+<linearGradient id="o" x2="1" y2=".3"><stop stop-color="#08172a"/><stop offset=".54" stop-color="#092b43"/><stop offset="1" stop-color="#085568"/></linearGradient>
+<linearGradient id="f" x2="0.15" y2="1"><stop stop-color="#2abbb8"/><stop offset=".5" stop-color="#7cfff0"/><stop offset="1" stop-color="#b6eaff"/></linearGradient>
+<pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#6acced" opacity=".22"/></pattern>
+</defs>
+<rect width="1040" height="244" rx="18" fill="url(#o)"/>
+<rect x="441" width="599" height="244" rx="18" fill="url(#g)"/>
+<g fill="none" stroke="#52deed" stroke-width="1" opacity=".17"><path d="M0 213 C190 177,295 289,517 216 S880 276,1040 137"/><path d="M0 220 C190 186,295 291,517 220 S880 283,1040 145"/><path d="M0 227 C190 195,295 293,517 224 S880 290,1040 153"/><path d="M0 234 C190 204,295 295,517 228 S880 297,1040 161"/><path d="M0 241 C190 213,295 297,517 232 S880 304,1040 169"/><path d="M0 248 C190 222,295 299,517 236 S880 311,1040 177"/><path d="M0 255 C190 231,295 301,517 240 S880 318,1040 185"/><path d="M0 262 C190 240,295 303,517 244 S880 325,1040 193"/><path d="M0 269 C190 249,295 305,517 248 S880 332,1040 201"/><path d="M0 276 C190 258,295 307,517 252 S880 339,1040 209"/><path d="M0 283 C190 267,295 309,517 256 S880 346,1040 217"/><path d="M0 290 C190 276,295 311,517 260 S880 353,1040 225"/><path d="M0 297 C190 285,295 313,517 264 S880 360,1040 233"/><path d="M0 304 C190 294,295 315,517 268 S880 367,1040 241"/><path d="M0 311 C190 303,295 317,517 272 S880 374,1040 249"/><path d="M0 318 C190 312,295 319,517 276 S880 381,1040 257"/>
+<circle cx="803" cy="128" r="107"/><circle cx="803" cy="128" r="90" stroke-dasharray="3 7"/><circle cx="803" cy="128" r="145"/>
+</g>
+<g font-family="Segoe UI,DejaVu Sans,sans-serif">
+<text x="52" y="118" font-size="61" font-weight="700" letter-spacing="-2.6" fill="#f3fbff">Barracuda<tspan fill="#44e5cd">Bits</tspan></text>
+<text x="55" y="161" font-size="21" fill="#b9dbe9">Small tools. Meaningful improvements.</text>
+</g>
+<g transform="rotate(-8,800,120)">
+<path d="M516 117h89l11 10h42m-76-39h38l12 12h52m-159 44h70l18-11h34m-82 28h55l13-10h64" fill="none" stroke="#43d5d1" stroke-width="1.6" opacity=".7"/>
+<path fill="#52e1d1" d="M547 93h7v7h-7zM534 160h5v5h-5zM593 69h6v6h-6zM497 115h5v5h-5zM563 132h9v9h-9zM617 166h6v6h-6z"/>
+<path fill="#29a5b1" d="M740 97l43-40 39 36-32-12zm-58 14 29-27 21 21zm19 53 16-29 34 8zm102-11 60-7-45 38 6-20z"/>
+<path fill="#81e9ea" d="M778 69l5-12 39 36-35-24zm-62 73-15 22 22-18z"/>
+<path d="M669 122L606 68l24 53-28 55 68-43Q770 166 874 152l57-7 54-22-52 2 39-12-103-27q-78-7-200 36Z" fill="url(#f)"/>
+<path d="M630 121l40 6 94-16 108-6 59 12 41-4-103-27q-80-6-200 36l-63-54z" fill="#2297ad"/>
+<path d="M666 124l93-26 111-12-65 19-90 9z" fill="#55efdb"/>
+<path d="M641 126l124-12 99-2 39 9-81 4-87-1-60 6z" fill="#093754"/>
+<path d="M678 132l120 1 77-6-30 17-44 4z" fill="#55b5cd"/>
+<path d="M857 123l-82 17 26 5-28 18 47-12z" fill="#0c526f"/>
+<path d="M881 100l-11 22 12 25-4-25zM913 131l20-6 52-2-36 8z" fill="#06253b"/>
+<path d="M921 124l6 7 3-8 6 5 2-6" fill="#edffff"/>
+<circle cx="901" cy="111" r="10" fill="#c6ffef"/><circle cx="902" cy="111" r="7" fill="#06253b"/><circle cx="905" cy="108" r="2" fill="white"/>
+<path d="M724 112.0l9 -2 5 9 -5 5z" fill="#093754"/><path d="M742 110.4l9 -2 5 9 -5 5z" fill="#093754"/><path d="M760 108.8l9 -2 5 9 -5 5z" fill="#093754"/><path d="M778 107.2l9 -2 5 9 -5 5z" fill="#093754"/><path d="M796 105.6l9 -2 5 9 -5 5z" fill="#093754"/><path d="M814 104.0l9 -2 5 9 -5 5z" fill="#093754"/><path d="M832 102.4l9 -2 5 9 -5 5z" fill="#093754"/></g></svg>
