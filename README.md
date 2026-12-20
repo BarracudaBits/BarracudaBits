@@ -1,8 +1,6 @@
 ![BarracudaBits — Small tools. Meaningful improvements.](assets/banner-reef-light.svg)
 
-I build tools for the places I already spend time, from my media library to the Windows desktop. Most start with a small task I want to make easier.
-
-I use OpenAI Codex as an AI assistant to write code, refine interfaces and document my projects.
+I build tools for the places I already spend time, from my media library to the Windows desktop. Most start with a small task I want to make easier. I use OpenAI Codex as an AI assistant to write code, refine interfaces and document my projects.
 
 ## Projects
 
