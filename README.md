@@ -1,8 +1,16 @@
 ![BarracudaBits — Small tools. Meaningful improvements.](assets/banner-reef-light.svg)
 
-I build tools for the places I already spend time, from my media library to the Windows desktop. Most start with a small task I want to make easier. I use OpenAI Codex as an AI assistant to write code, refine interfaces and document my projects.
+I build tools for the places I already spend time, from my media library to the Windows desktop. Some help with everyday tasks. Others grew out of things I enjoy watching, like a reef that changes with the time of day. I use OpenAI Codex as an AI assistant to write code, refine interfaces and document my projects.
 
 ## Projects
+
+### Barracuda Bits Aquarium
+
+[![Barracuda Bits Aquarium with a sea turtle swimming above the coral reef](https://raw.githubusercontent.com/BarracudaBits/aquarium-screensaver/main/docs/banner.png)](https://github.com/BarracudaBits/aquarium-screensaver)
+
+Watch sea turtles in a kelp forest or set your screensaver to tour all 13 underwater habitats. Open Desktop Aquarium to follow individual animals, photograph them and keep a field journal. The aquarium runs offline and adjusts its lighting to local time.
+
+[Explore the project](https://github.com/BarracudaBits/aquarium-screensaver) · [Try the web aquarium](https://barracudabits.de/aquarium)
 
 <table>
 <tr>
