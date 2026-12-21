@@ -7,7 +7,7 @@ I build tools for the places I already spend time, from my media library to my d
 <table width="100%">
 <tr>
 <td valign="top">
-<a href="https://github.com/BarracudaBits/aquarium-screensaver"><img width="100%" src="https://raw.githubusercontent.com/BarracudaBits/aquarium-screensaver/main/docs/banner.png" alt="Barracuda Bits Aquarium with a sea turtle swimming above the coral reef"></a>
+<a href="https://github.com/BarracudaBits/aquarium-screensaver"><img width="100%" src="assets/aquarium-banner.svg" alt="Barracuda Bits Aquarium with a sea turtle swimming above the coral reef"></a>
 <h3><a href="https://github.com/BarracudaBits/aquarium-screensaver">Barracuda Bits Aquarium</a></h3>
 <p>Follow a sea turtle through the kelp forest, photograph the animals you meet and keep a field journal. The desktop aquarium runs offline, with 13 habitats and lighting that follows the time of day.</p>
 <p><strong>Windows 10 and 11 (x64)</strong> · Use the installer to add the aquarium to Windows Screen Saver Settings, or extract the portable ZIP to try it.</p>
