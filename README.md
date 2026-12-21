@@ -4,18 +4,19 @@ I build tools for the places I already spend time, from my media library to my d
 
 ## Projects
 
-### Barracuda Bits Aquarium
-
-[![Barracuda Bits Aquarium with a sea turtle swimming above the coral reef](https://raw.githubusercontent.com/BarracudaBits/aquarium-screensaver/main/docs/banner.png)](https://github.com/BarracudaBits/aquarium-screensaver)
-
-Follow a sea turtle through the kelp forest, photograph the animals you meet and keep a field journal. The desktop aquarium runs offline, with 13 habitats and lighting that follows the time of day.
-
-- **[Windows 1.0.0](https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/windows-v1.0.0)** · Use the installer to add the aquarium to Windows Screen Saver Settings, or extract the portable ZIP to try it on Windows 10 or 11 (x64).
-- **[Linux 1.0.0](https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/linux-v1.0.0)** · Install the DEB to explore the aquarium on X11 or Wayland. On X11, add it to XScreenSaver for an idle-time tour.
-
-[Explore the project](https://github.com/BarracudaBits/aquarium-screensaver) · [Try the web aquarium](https://barracudabits.de/aquarium)
-
-<table>
+<table width="100%">
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/BarracudaBits/aquarium-screensaver"><img width="100%" src="https://raw.githubusercontent.com/BarracudaBits/aquarium-screensaver/main/docs/banner.png" alt="Barracuda Bits Aquarium with a sea turtle swimming above the coral reef"></a>
+<h3><a href="https://github.com/BarracudaBits/aquarium-screensaver">Barracuda Bits Aquarium</a></h3>
+<p>Follow a sea turtle through the kelp forest, photograph the animals you meet and keep a field journal. The desktop aquarium runs offline, with 13 habitats and lighting that follows the time of day.</p>
+<p><strong>Windows 10 and 11 (x64)</strong> · Use the installer to add the aquarium to Windows Screen Saver Settings, or extract the portable ZIP to try it.</p>
+<p><strong>Linux</strong> · Install the DEB to explore the aquarium on X11 or Wayland. On X11, add it to XScreenSaver for an idle-time tour.</p>
+</td>
+</tr>
+<tr>
+<td colspan="2"><strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/windows-v1.0.0">Windows 1.0.0</a></strong> · <strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/linux-v1.0.0">Linux 1.0.0</a></strong> · <a href="https://github.com/BarracudaBits/aquarium-screensaver">Explore the project</a> · <a href="https://barracudabits.de/aquarium">Try the web aquarium</a></td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/BarracudaBits/jellyfin-plugin-personal-ratings"><img width="100%" src="assets/user-rating.svg" alt="A film projector casts a golden star onto a ringed planet above a mountain range"></a>
