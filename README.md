@@ -1,6 +1,6 @@
 ![BarracudaBits — Small tools. Meaningful improvements.](assets/banner-reef-light.svg)
 
-I build tools for the places I already spend time, from my media library to the Windows desktop. Some help with everyday tasks. Others grew out of things I enjoy watching, like a reef that changes with the time of day. I use OpenAI Codex as an AI assistant to write code, refine interfaces and document my projects.
+I build tools for the places I already spend time, from my media library to my desktop. Some help with everyday tasks. Others grew out of things I enjoy watching, like a reef that changes with the time of day. I use OpenAI Codex as an AI assistant to write code, refine interfaces and document my projects.
 
 ## Projects
 
@@ -8,7 +8,10 @@ I build tools for the places I already spend time, from my media library to the 
 
 [![Barracuda Bits Aquarium with a sea turtle swimming above the coral reef](https://raw.githubusercontent.com/BarracudaBits/aquarium-screensaver/main/docs/banner.png)](https://github.com/BarracudaBits/aquarium-screensaver)
 
-Watch sea turtles in a kelp forest or set your screensaver to tour all 13 underwater habitats. Open Desktop Aquarium to follow individual animals, photograph them and keep a field journal. The aquarium runs offline and adjusts its lighting to local time.
+Follow a sea turtle through the kelp forest, photograph the animals you meet and keep a field journal. The desktop aquarium runs offline, with 13 habitats and lighting that follows the time of day.
+
+- **[Windows 1.0.0](https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/windows-v1.0.0)** · Use the installer to add the aquarium to Windows Screen Saver Settings, or extract the portable ZIP to try it on Windows 10 or 11 (x64).
+- **[Linux 1.0.0](https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/linux-v1.0.0)** · Install the DEB to explore the aquarium on X11 or Wayland. On X11, add it to XScreenSaver for an idle-time tour.
 
 [Explore the project](https://github.com/BarracudaBits/aquarium-screensaver) · [Try the web aquarium](https://barracudabits.de/aquarium)
 
