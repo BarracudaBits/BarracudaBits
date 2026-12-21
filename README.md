@@ -6,7 +6,7 @@ I build tools for the places I already spend time, from my media library to my d
 
 <table width="100%">
 <tr>
-<td colspan="2" valign="top">
+<td valign="top">
 <a href="https://github.com/BarracudaBits/aquarium-screensaver"><img width="100%" src="https://raw.githubusercontent.com/BarracudaBits/aquarium-screensaver/main/docs/banner.png" alt="Barracuda Bits Aquarium with a sea turtle swimming above the coral reef"></a>
 <h3><a href="https://github.com/BarracudaBits/aquarium-screensaver">Barracuda Bits Aquarium</a></h3>
 <p>Follow a sea turtle through the kelp forest, photograph the animals you meet and keep a field journal. The desktop aquarium runs offline, with 13 habitats and lighting that follows the time of day.</p>
@@ -15,8 +15,11 @@ I build tools for the places I already spend time, from my media library to my d
 </td>
 </tr>
 <tr>
-<td colspan="2"><strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/windows-v1.0.0">Windows 1.0.0</a></strong> · <strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/linux-v1.0.0">Linux 1.0.0</a></strong> · <a href="https://github.com/BarracudaBits/aquarium-screensaver">Explore the project</a> · <a href="https://barracudabits.de/aquarium">Try the web aquarium</a></td>
+<td><strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/windows-v1.0.0">Windows 1.0.0</a></strong> · <strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/linux-v1.0.0">Linux 1.0.0</a></strong> · <a href="https://github.com/BarracudaBits/aquarium-screensaver">Explore the project</a> · <a href="https://barracudabits.de/aquarium">Try the web aquarium</a></td>
 </tr>
+</table>
+
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/BarracudaBits/jellyfin-plugin-personal-ratings"><img width="100%" src="assets/user-rating.svg" alt="A film projector casts a golden star onto a ringed planet above a mountain range"></a>
