@@ -15,7 +15,7 @@ I build tools for the places I already spend time, from my media library to my d
 </td>
 </tr>
 <tr>
-<td><strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/windows-v1.0.0">Windows 1.0.0</a></strong> · <strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/tag/linux-v1.0.0">Linux 1.0.0</a></strong> · <a href="https://github.com/BarracudaBits/aquarium-screensaver">Explore the project</a> · <a href="https://barracudabits.de/aquarium">Try the web aquarium</a></td>
+<td><strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/download/v1.1.0/BarracudaBitsAquarium-Setup-1.1.0-x64.exe">Windows installer 1.1.0</a></strong> · <a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/download/v1.1.0/BarracudaBitsAquarium-Portable-1.1.0-x64.zip">Portable ZIP</a> · <strong><a href="https://github.com/BarracudaBits/aquarium-screensaver/releases/download/v1.1.0/barracuda-aquarium_1.1.0_all.deb">Linux DEB 1.1.0</a></strong> · <a href="https://github.com/BarracudaBits/aquarium-screensaver">Explore the project</a> · <a href="https://barracudabits.de/aquarium">Try the web aquarium</a></td>
 </tr>
 </table>
 
